@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="Moons%20Rom%20Purple%20Crescent%20Logo.webp" width="350">
-</>
+  <img src="Moons%20Rom%20Purple%20Crescent%20Logo.png" width="350" alt="Moon's Rom Logo">
+</p>
 ---
 
 ## 🌙 About

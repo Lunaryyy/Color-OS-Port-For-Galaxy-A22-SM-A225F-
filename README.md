@@ -80,19 +80,26 @@ Make sure your bootloader is unlocked and that every image you use matches your 
 
 **IMPORTANT:** The included TWRP archive is labelled A12. Verify compatibility with your firmware before flashing. Do not assume the Magisk-patched image is suitable for every firmware version.
 
-## 📲 Installing Moon's Rom
+## 📲 Installing Moon's Rom (WARNING : THIS WILL ERASE ALL YOUR DATA)
 
 Moon's Rom is distributed as a flashable ZIP package and is designed to be installed using TWRP Recovery.
 
 ### General Installation
 
 1. Back up your important data.
-2. Boot into TWRP Recovery.
-3. Follow the preparation and wipe instructions for the specific ROM release.
-4. Locate the Moon's Rom ZIP package.
-5. Select and flash the ROM.
-6. Follow any additional instructions included with the release.
-7. Reboot your device.
+2. Boot into TWRP Recovery. (By holding Power + Volume Up)
+3. Go on ,,Wipe,, 
+4. Press ,,Format Data,,
+5. Type ,,yes,, as instructed
+6. Reboot to recovery on the ,,Reboot,, tab
+7. Plug your phone in your pc
+8. Drag and Drop the Custom Rom File
+9. Go to ,,Install,,
+10. Select the Dropped Zip
+11. Untick ,,Skip Digest Check Before Installing Zip,,
+12. Swipe The Slider to flash the ROM
+13. After Installing Reboot your device
+14. Done!
 
 **Note:** Installation requirements can vary between releases. Always read the release notes before flashing.
 

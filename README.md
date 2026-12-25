@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Moons%20Rom%20Purple%20Crescent%20Logo.png" width="600" alt="Moon's Rom Logo">
+  <img src="moons%20logo.png" width="600" alt="Moon's Rom Logo">
 </p>
 ## 🌙 About
 

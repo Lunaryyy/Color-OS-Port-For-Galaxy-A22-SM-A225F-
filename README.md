@@ -106,16 +106,6 @@ Moon's Rom is an unofficial community project.
 - Do not flash on unsupported devices.
 - The developer is not responsible for damage, data loss or boot issues caused by improper installation.
 
-## ❤️ Credits & Thanks
-
-Special thanks to:
-
-- OPPO / ColorOS — Original software and inspiration.
-- TWRP Team — Custom recovery.
-- Magisk Team — Magisk and boot image patching.
-- XDA Developers — Development resources and community knowledge.
-- All contributors and testers who help improve the project.
-
 ## 📋 Project Information
 
 | Information  | Details               |

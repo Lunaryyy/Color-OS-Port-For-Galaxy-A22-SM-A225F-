@@ -132,10 +132,4 @@ Moon's Rom is built around one simple idea: bringing a fresh, beautiful and mode
 
 Thank you for checking out the project and supporting its development.
 
----
-
-\<p align="center">
-&#x20; \<b>Made with love by Moon <3\</b>
-&#x20; \<br>\<br>
-&#x20; Feel the Moon. Enjoy the ROM. 🌙
-\</p>
+Now, Enjoy!

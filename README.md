@@ -1,8 +1,6 @@
 <p align="center">
   <img src="Moons%20Rom%20Purple%20Crescent%20Logo.png" width="600" alt="Moon's Rom Logo">
 </p>
----
-
 ## 🌙 About
 
 **Moon's Rom <3** is a custom ROM project based on ColorOS 17, developed specifically for the Samsung Galaxy A22 4G (SM-A225F).

@@ -41,7 +41,7 @@ All necessary files are provided in this repository.
 | `Odin3_v3.14.4.zip`      | Odin flashing utility              |
 | `TWRP12.1_a225f-A12.tar` | TWRP custom recovery               |
 | `magisk patched.tar`     | Magisk-patched image               |
-| `Moon's Rom.zip`         | Custom ROM package (when released) |
+| `ColorOS-17.0.1-A225F-TEST7`         | Custom ROM package (when released) |
 
 ## 🛠️ TWRP Installation Guide (SM-A225F)
 

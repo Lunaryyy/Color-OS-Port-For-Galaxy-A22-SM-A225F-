@@ -74,7 +74,7 @@ Make sure your bootloader is unlocked and that every image you use matches your 
 10. Return the device to Download Mode as required.
 11. Select AP again and choose `TWRP12.1_a225f-A12.tar`.
 12. Flash the recovery.
-13. Boot directly into TWRP Recovery using the appropriate hardware-button combination.
+13. Boot directly into TWRP Recovery using the appropriate hardware-button combination. (Power + Volume Up)
 14. Follow the recovery developer's instructions for running multidisabler and preparing the device.
 15. Reboot into Recovery when instructed.
 

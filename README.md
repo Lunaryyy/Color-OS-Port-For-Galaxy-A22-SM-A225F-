@@ -17,6 +17,8 @@ Made with passion. Made for the A22 community. ❤️
 | --------------------- | -------- |
 | Samsung Galaxy A22 4G | SM-A225F |
 
+The screen MIGHT go Black on setup
+
 **Supported device:** Galaxy A22 4G only. Do not flash on other models.
 
 ## ✨ Features
